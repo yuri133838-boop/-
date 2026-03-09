@@ -1,0 +1,1 @@
+"""Terms extraction application package."""
